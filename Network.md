@@ -1,6 +1,4 @@
-# Network
-
-Relatório sobre os Scripts de Verificação de Rede
+# Scripts de Verificação de Rede
 
 1. **`discovery.py`**:
     - O script em quetão tem como finalidade verificar o status dos hosts em uma determinada rede. Para isso, ele recebe um argumento da linha de comando que representa a rede a ser verificada. Em seguida, o script gera uma lista de endereços IP dentro dessa rede e tenta estabelecer uma conexão TCP com a porta 80 em cada um desses endereços. Os resultados da verificação são exibidos no console, indicando quais endereços IP estão "up" (acessíveis na porta 80) e quais estão "down" (inacessíveis ou com erro).
